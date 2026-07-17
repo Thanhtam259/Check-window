@@ -145,7 +145,7 @@ function Get-DecodedRegistryKey {
 }
 $registryKey = Get-DecodedRegistryKey
 
-# --- Kiểm tra xem key Registry có phải là GVLK công khai hay không ---
+# --- Kiểm tra xem key Registry có phải là GVLK công khai hay khttps://github.com/Thanhtam259/Check-window/securityhông ---
 $registryKeyIsGVLK = Test-IsGVLK -key $registryKey
 $registryKeyGVLKName = if ($registryKeyIsGVLK) { $gvlkList[$registryKey.Trim().ToUpper()] } else { "" }
 
@@ -253,7 +253,7 @@ if($validOspp){
                     $status="Đã kích hoạt"
                 }
                 elseif($raw -match "GRACE"){
-                    $status="Thời gian ân hạn"
+                    $status="Đang dùng thử hoặc không bản quyền"
                 }
                 else{
                     $status=$matches[1].Trim()
@@ -654,7 +654,7 @@ while ($true) {
     }
     elseif ($key.Key -eq 'D2' -or $key.Key -eq 'NumPad2') {
         Write-Host ""
-        $confirm = Read-Host "Bạn có chắc muốn gỡ Product Key Windows khỏi máy này? (Y/N)"
+        $confirm = Read-Host "Bạn có chắc muốn gỡ Product Key Office khỏi máy này? (Y/N)"
         if ($confirm -eq 'Y' -or $confirm -eq 'y') { Remove-OfficeKey }
         Write-Host ""
         Write-Host "Mẹo: Nhấn [5] ở menu chính để quét lại và kiểm tra kết quả mới nhất." -ForegroundColor DarkCyan
