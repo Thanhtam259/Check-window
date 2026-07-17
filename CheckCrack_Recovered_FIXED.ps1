@@ -482,7 +482,7 @@ function Remove-OfficeOhook {
     if ($foundAny) {
         Write-Host "Đã gỡ bỏ tệp OHook giả mạo khỏi Office." -ForegroundColor Green
         Write-Host "QUAN TRỌNG: Tệp sppc.dll gốc của Microsoft sẽ không được tự động khôi phục sau khi thực hiện thao tác này." -ForegroundColor Yellow
-        Write-Host "Office có thể hiển thị trạng thái "Không có bản quyền" cho đến khi bạn:" -ForegroundColor Cyan
+        Write-Host "Office có thể hiển thị trạng thái Không có bản quyền cho đến khi bạn:" -ForegroundColor Cyan
         Write-Host "  Vào Cài đặt (Settings) → Ứng dụng (Apps) → Microsoft 365/Office → Sửa đổi (Modify) → Sửa chữa nhanh (Quick Repair)." -ForegroundColor White
         Write-Host "     Hoặc sử dụng Online Repair (Sửa chữa trực tuyến) nếu Quick Repair (Sửa chữa nhanh) không thể khôi phục được tệp." -ForegroundColor White
         Write-Host "  2) Sau khi sửa chữa hoàn tất, hãy kích hoạt lại Office bằng tài khoản Microsoft đã được cấp phép." -ForegroundColor White
